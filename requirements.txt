@@ -1,0 +1,9 @@
+openai>=1.42
+requests>=2.32
+beautifulsoup4>=4.12
+pandas>=2.2
+python-dotenv>=1.0
+supabase>=2.7
+streamlit>=1.37
+modal>=0.65
+cloudscraper>=1.2
